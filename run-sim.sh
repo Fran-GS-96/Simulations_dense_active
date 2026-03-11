@@ -27,7 +27,7 @@ python main_simulation.py \
     --ba 1.5 \
     --int_length 2.5\
     --dt 0.001 \
-    --steps 100000 \
+    --steps 1000000 \
     --box_x 30.5 \
     --box_y 30.5 \
     --dt 0.001 \

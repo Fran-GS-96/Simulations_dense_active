@@ -33,7 +33,7 @@ start_time=$(date +%s)
 echo "####################################################"
 echo "Step 1: Generating animation frames from the data file..."
 echo "####################################################"
-python Create_animation_v5.1.2_.py $FILE_NAME
+python Create_animation.py $FILE_NAME
 
 # --- Step 2: Clean up temporary files ---
 echo "####################################################"
